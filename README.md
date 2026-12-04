@@ -7,7 +7,7 @@ Desenvolvedor em evolução. Estou aprendendo e construindo um projeto de cada v
 - Estudando e praticando **Python** (nível intermediário)
 - Dando os primeiros passos no desenvolvimento web com **HTML** e **CSS**
 - Uso **Git** e **GitHub** para versionar e organizar meus projetos
-- 
+  
 ##  Tecnologias e ferramentas
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
