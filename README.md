@@ -18,6 +18,7 @@ Desenvolvedor em evolução. Estou aprendendo e construindo um projeto de cada v
 
 ## 📌 Projetos em destaque
 
+Calculadora em python- (https://github.com/GabersMarks/Calculadora-em-python-executavel) 
 
 ## 🎯 Objetivos
 
